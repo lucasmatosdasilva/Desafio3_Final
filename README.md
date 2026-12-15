@@ -2,7 +2,7 @@
 
 Meu portfólio profissional, desenvolvido no Programa Trilhas (Desafio 2). Reúne minha trajetória, habilidades, projetos e experiência em Ciência de Dados, sistemas embarcados e educação digital.
 
-🔗 **Acesse online:** https://lucasmatosdasilva.github.io
+🔗 **Acesse online:** [https://lucasmatosdasilva.github.io](https://lucasmatosdasilva.github.io/Desafio3_Final/)
 
 ## Funcionalidades
 - Texto que se digita sozinho e onda animada que reage ao mouse
