@@ -1,0 +1,16 @@
+COMO USAR (VS Code)
+
+1) portfolio/  -> abra a pasta no VS Code. Suba o conteudo dela (index.html, css, js, assets, README.md)
+   para um repositorio publico chamado EXATAMENTE: lucasmatosdasilva.github.io
+   Depois: Settings > Pages > Deploy from a branch > main > /(root)
+   Link final: https://lucasmatosdasilva.github.io
+
+2) perfil-github/README.md -> suba para um repositorio publico chamado: lucasmatosdasilva
+   (o README aparece na pagina inicial do seu perfil)
+
+3) modelo-readme-projeto/README.md -> copie para os outros repositorios do Programa Trilhas
+   e troque nome, descricao e tecnologias.
+
+Links para enviar no desafio:
+  GitHub:    https://github.com/lucasmatosdasilva
+  Portfolio: https://lucasmatosdasilva.github.io
